@@ -2,7 +2,6 @@ import 'dart:convert';
 import 'dart:math';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:flutter_svg/flutter_svg.dart';
 import '../../../../l10n/app_localizations.dart';
 import '../../../../core/error/error_mapper.dart';
 import '../../../../core/constants/api_constants.dart';
@@ -324,8 +323,8 @@ class _HomePageState extends State<HomePage> with WidgetsBindingObserver {
                     // Bagisto logo + text
                     Row(
                       children: [
-                        SvgPicture.asset(
-                          'assets/images/bagisto_logo.svg',
+                        Image.asset(
+                          'assets/images/asaan_logo.png',
                           width: 20,
                           height: 20,
                         ),

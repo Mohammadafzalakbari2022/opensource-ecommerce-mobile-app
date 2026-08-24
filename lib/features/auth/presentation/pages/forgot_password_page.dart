@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:flutter_svg/flutter_svg.dart';
 import '../../../../core/theme/app_theme.dart';
 import '../../../../core/widgets/app_back_button.dart';
 import '../../../../l10n/app_localizations.dart';
@@ -263,8 +262,8 @@ class _ForgotPasswordPageState extends State<ForgotPasswordPage> {
 
   Widget _buildLogo(bool isDark) {
     return Center(
-      child: SvgPicture.asset(
-        'assets/images/bagisto_logo.svg',
+      child: Image.asset(
+        'assets/images/asaan_logo.png',
         height: 60,
         width: 60,
       ),

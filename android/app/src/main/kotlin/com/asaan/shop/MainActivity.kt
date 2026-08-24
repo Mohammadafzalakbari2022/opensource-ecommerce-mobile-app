@@ -1,5 +1,6 @@
-package com.bagisto.bagisto_flutter
+package com.asaan.shop
 
 import io.flutter.embedding.android.FlutterActivity
 
 class MainActivity : FlutterActivity()
+

@@ -70,3 +70,7 @@ assets/ml/
 # **/GoogleService-Info.plist
 # !android/app/google-services.json
 # !ios/Runner/GoogleService-Info.plist
+
+# ASAAN brand assets must be tracked despite the global image ignore
+!assets/images/**
+!android/ic_launcher-playstore.png

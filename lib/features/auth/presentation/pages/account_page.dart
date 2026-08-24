@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:flutter_svg/flutter_svg.dart';
 import '../../../../core/currency/currency_cubit.dart';
 import '../../../../core/graphql/graphql_client.dart';
 import '../../../../core/locale/locale_cubit.dart';
@@ -199,8 +198,8 @@ class _LoggedOutView extends StatelessWidget {
   /// Bagisto logo icon + "bagisto" wordmark
   Widget _buildLogo(bool isDark) {
     return Center(
-      child: SvgPicture.asset(
-        'assets/images/bagisto_logo.svg',
+      child: Image.asset(
+        'assets/images/asaan_logo.png',
         height: 60,
         width: 60,
       ),
