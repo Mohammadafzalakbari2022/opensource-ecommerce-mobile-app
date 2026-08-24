@@ -1,0 +1,763 @@
+{
+  "@@locale": "fa_AF",
+  "appTitle": "آسان",
+  "homeFailedToLoad": "بارگیری صفحه اصلی ناکام شد",
+  "commonUnknownError": "خطای ناشناخته",
+  "commonRetry": "تلاش دوباره",
+  "commonTimeoutError": "سرور زیاد طول می‌دهد. لطفاً اتصال انترنت خود را بررسی کرده و دوباره تلاش کنید.",
+  "commonUnableToReachServer": "به سرور دسترسی ممکن نشد. لطفاً اتصال انترنت خود را بررسی و دوباره تلاش کنید.",
+  "commonNetworkError": "خطای شبکه رخ داد. لطفاً اتصال انترنت خود را بررسی و دوباره تلاش کنید.",
+  "commonProcessingError": "هنگام پردازش معلومات مشکلی پیش آمد. لطفاً بعداً دوباره تلاش کنید.",
+  "commonMissingInformation": "معلومات ضروری ناقص است. لطفاً همه فیلدهای ضروری را پر کرده و دوباره تلاش کنید.",
+  "commonTooManyRequests": "درخواست‌های بیش از حد. لطفاً کمی صبر کنید.",
+  "commonServerError": "سرور با خطا مواجه شد. لطفاً بعداً دوباره تلاش کنید.",
+  "commonPermissionDenied": "شما اجازه انجام این کار را ندارید.",
+  "commonSecureConnectionError": "اتصال امن ایجاد نشد. لطفاً بعداً دوباره تلاش کنید.",
+  "commonCartSessionExpired": "نشست سبد خرید شما منقضی شد. لطفاً دوباره تلاش کنید.",
+  "commonGenericError": "مشکلی پیش آمد. لطفاً دوباره تلاش کنید.",
+  "commonGenericErrorWithContext": "هنگام {context} مشکلی پیش آمد. لطفاً دوباره تلاش کنید.",
+  "@commonGenericErrorWithContext": {
+    "placeholders": {
+      "context": {}
+    }
+  },
+  "commonEdit": "ویرایش",
+  "authInvalidCredentials": "ایمیل یا رمز عبوری که وارد کردید نادرست است. لطفاً دوباره تلاش کنید.",
+  "authSessionExpired": "نشست شما منقضی شده است. لطفاً دوباره داخل شوید.",
+  "authSessionInvalid": "نشست شما دیگر معتبر نیست. لطفاً دوباره داخل شوید.",
+  "homeFeaturedProducts": "محصولات ویژه",
+  "homeDefaultProducts": "محصولات",
+  "homeBackToTop": "بازگشت به بالا",
+  "homeViewCart": "دیدن سبد",
+  "homeAddedToCartMessage": "{productName} به سبد اضافه شد",
+  "@homeAddedToCartMessage": {
+    "placeholders": {
+      "productName": {}
+    }
+  },
+  "homeLoginToManageWishlist": "برای مدیریت فهرست خواسته‌ها وارد شوید",
+  "homeAddedToWishlist": "به فهرست خواسته‌ها اضافه شد",
+  "homeRemovedFromWishlist": "از فهرست خواسته‌ها حذف شد",
+  "homeViewAll": "دیدن همه",
+  "homeCollections": "مجموعه‌ها",
+  "homeCategorySemanticLabel": "دسته {categoryName}",
+  "@homeCategorySemanticLabel": {
+    "placeholders": {
+      "categoryName": {}
+    }
+  },
+  "homeDiscountOff": "{percent}% تخفیف",
+  "@homeDiscountOff": {
+    "placeholders": {
+      "percent": {}
+    }
+  },
+  "productFailedToLoad": "بارگیری محصول ناکام شد",
+  "productNotFound": "محصول یافت نشد",
+  "productDetail": "جزئیات محصول",
+  "productDetails": "جزئیات",
+  "productShowLess": "کمتر نشان بده",
+  "productLoadMore": "بیشتر بار کن",
+  "productMoreInformations": "معلومات بیشتر",
+  "productSku": "کد محصول",
+  "productType": "نوعیت",
+  "productBrand": "مارک",
+  "productColor": "رنگ",
+  "productSize": "اندازه",
+  "productReviews": "نظرات",
+  "productNoReviewsYet": "هنوز نظری ثبت نشده است",
+  "productRating": "{count} امتیاز",
+  "@productRating": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "productReviewsCount": "{count} نظر",
+  "@productReviewsCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "productPostedOn": "نشر شده در {day} {month} {year}",
+  "@productPostedOn": {
+    "placeholders": {
+      "day": {},
+      "month": {},
+      "year": {}
+    }
+  },
+  "productReviewSubmitted": "نظر شما ثبت شد!",
+  "productWriteReview": "نوشتن نظر",
+  "productPleaseLoginForReviews": "برای دیدن نظرات خود وارد شوید",
+  "productLoadMoreReviews": "بارگیری نظرات بیشتر",
+  "productRelatedProduct": "محصول مرتبط",
+  "productDiscountOff": "{percent}% تخفیف",
+  "@productDiscountOff": {
+    "placeholders": {
+      "percent": {}
+    }
+  },
+  "productVeryGood": "خیلی خوب",
+  "productGood": "خوب",
+  "productAverage": "متوسط",
+  "productBad": "بد",
+  "productVeryBad": "خیلی بد",
+  "productInStock": "موجود است",
+  "productOutOfStock": "ناموجود است",
+  "productQuantity": "تعداد",
+  "productWishlistAction": "خواسته‌ها",
+  "productCompareAction": "مقایسه",
+  "productShareAction": "اشتراک‌گذاری",
+  "productLoginToCompare": "برای افزودن به مقایسه وارد شوید",
+  "productAddedToCompare": "به مقایسه اضافه شد",
+  "productAddToCart": "افزودن به سبد",
+  "accountMoveToCart": "انتقال به سبد",
+  "productBuyNow": "خرید فوری",
+  "productSelectOptionsFirst": "لطفاً نخست گزینه‌های محصول را انتخاب کنید",
+  "productBookingBookTable": "رزرو میز *",
+  "productBookingSelectDateRequired": "انتخاب تاریخ *",
+  "productBookingSelectSlotRequired": "انتخاب وقت *",
+  "productBookingSpecialRequestNotesRequired": "درخواست/یادداشت خاص *",
+  "productBookingBookAppointment": "رزرو ملاقات *",
+  "productBookingDateFormatHint": "سال-ماه-روز",
+  "productBookingFrom": "از",
+  "productBookingTo": "تا",
+  "productBookingSelectDate": "انتخاب تاریخ",
+  "productBookingLocation": "موقعیت",
+  "productBookingSlotDuration": "مدت وقت",
+  "productBookingAvailability": "وضعیت موجودیت",
+  "productBookingStartDate": "تاریخ آغاز",
+  "productBookingEndDate": "تاریخ ختم",
+  "productBookingDate": "تاریخ",
+  "productBookingViewOnMap": "دیدن در نقشه",
+  "productBookingEventOn": "رویداد در :",
+  "productBookingBookYourTicket": "خرید تکت",
+  "productBookingSlotDurationLabel": "مدت وقت :",
+  "productBookingDurationMinutes": "{count} دقیقه",
+  "@productBookingDurationMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "productBookingAvailableFrom": "موجود از",
+  "productBookingAvailableTo": "موجود تا",
+  "productBookingSpecialRequestNotesHint": "درخواست/یادداشت خاص",
+  "productBookingChooseRentOption": "انتخاب گزینه کرایه *",
+  "productBookingDailyBasis": "مبنای روزانه",
+  "productBookingHourlyBasis": "مبنای ساعتی",
+  "productBookingNoDatesAvailable": "تاریخ قابل رزرو وجود ندارد",
+  "productBookingSelectSlot": "انتخاب وقت",
+  "productBookingSelectDateFirst": "نخست تاریخ را انتخاب کنید",
+  "productBookingChooseDateFirstToSeeSlots": "برای دیدن وقت‌های موجود، نخست تاریخ را انتخاب کنید.",
+  "productBookingLoadingSlots": "بارگیری وقت‌ها...",
+  "productBookingSlotsLoadingForSelectedDate": "وقت‌های موجود برای تاریخ انتخابی در حال بارگیری است.",
+  "productBookingUnableToLoadSlots": "بارگیری وقت‌ها ممکن نشد",
+  "productBookingNoSlotsAvailable": "وقتی موجود نیست",
+  "productBookingNoSlotsAvailableForSelectedDate": "برای تاریخ انتخابی وقتی موجود نیست.",
+  "productBookingSelectOneSlotToContinue": "برای ادامه یک وقت موجود انتخاب کنید.",
+  "productBookingSpecialRequestNotesLowercase": "یادداشت درخواست خاص",
+  "productDownloadableLinks": "لینک‌ها",
+  "productDownloadableSamples": "نمونه‌ها",
+  "productDownloadSample": "بارگیری نمونه",
+  "productDefaultName": "محصول",
+  "categoryDefaultName": "دسته‌ها",
+  "categorySubCategories": "زیردسته‌ها",
+  "categorySomethingWentWrong": "مشکلی پیش آمد",
+  "categoryUnknownError": "خطای ناشناخته",
+  "categoryItemsFound": "{count} قلم یافت شد",
+  "@categoryItemsFound": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "categoryNoProductsFound": "محصولی یافت نشد",
+  "categorySort": "مرتب‌سازی",
+  "categorySortByTitle": "مرتب‌سازی بر اساس",
+  "categorySortAZ": "الف تا ی",
+  "categorySortZA": "ی تا الف",
+  "categorySortNewest": "جدیدترین",
+  "categorySortOldest": "قدیمی‌ترین",
+  "categorySortCheapest": "ارزان‌ترین",
+  "categorySortExpensive": "گران‌ترین",
+  "categoryFilter": "فلتر",
+  "categoryFilters": "فیلترها",
+  "categoryNoFiltersAvailable": "فیلتری موجود نیست",
+  "categoryFiltersWillAppear": "فیلترها هنگام موجود بودن برای این دسته نمایش داده می‌شوند",
+  "categoryApplyFilters": "اعمال فیلترها",
+  "categoryApplyFiltersCount": "اعمال فیلترها ({count})",
+  "@categoryApplyFiltersCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "categoryClearAll": "پاک کردن همه",
+  "categoryTryAdjustingFilters": "فیلترها یا معیار جستجوی خود را تغییر دهید",
+  "categoryError": "خطا",
+  "categoryLoginToManageWishlist": "برای مدیریت فهرست خواسته‌ها وارد شوید",
+  "categoryAddedToWishlist": "به فهرست خواسته‌ها اضافه شد",
+  "categoryRemovedFromWishlist": "از فهرست خواسته‌ها حذف شد",
+  "categoryFailedToUpdateWishlist": "به‌روزرسانی فهرست خواسته‌ها ناکام شد: {error}",
+  "@categoryFailedToUpdateWishlist": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "wishlistItemRemoved": "قلم از فهرست خواسته‌ها حذف شد",
+  "cart": "سبد خرید",
+  "cartPleaseLoginWishlist": "برای دیدن فهرست خواسته‌ها وارد شوید",
+  "cartItemsInCart": "{count} {itemText} در سبد",
+  "@cartItemsInCart": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "itemText": {}
+    }
+  },
+  "cartYourCartEmpty": "سبد شما خالی است",
+  "cartAddProductsHere": "برای دیدن محصولات، آن‌ها را به سبد اضافه کنید",
+  "cartContinueShopping": "ادامه خرید",
+  "cartUnit": "عدد",
+  "cartUnits": "عدد",
+  "cartPleaseLoginWishlistAdd": "برای افزودن به فهرست خواسته‌ها وارد شوید",
+  "cartMovedToWishlist": "به فهرست خواسته‌ها منتقل شد",
+  "cartFailedMoveWishlist": "انتقال به فهرست خواسته‌ها ناکام شد: {error}",
+  "@cartFailedMoveWishlist": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "cartAddedToCartSuccess": "محصول با موفقیت به سبد اضافه شد",
+  "productSelectDownloadLink": "لطفاً حداقل یک لینک را انتخاب کنید",
+  "cartViewMore": "بیشتر",
+  "cartViewLess": "کمتر",
+  "cartEmptyCartAction": "خالی کردن سبد",
+  "cartApplyCoupon": "اعمال کوپن",
+  "cartCouponCode": "کد کوپن",
+  "cartApply": "اعمال",
+  "cartAppliedCoupon": "کوپن اعمال شده",
+  "cartRemove": "حذف",
+  "cartPriceBreak": "تفکیک قیمت",
+  "cartSubTotal": "مجموع جزئی",
+  "cartDiscount": "تخفیف",
+  "cartDeliveryCharges": "هزینه ارسال",
+  "cartTax": "مالیه",
+  "cartGrandTotal": "مجموع کل",
+  "cartAmountToBePaid": "مبلغ قابل پرداخت",
+  "cartPayNow": "همین حالا پرداخت کنید",
+  "cartRemoveItem": "حذف قلم",
+  "cartRemoveItemConfirm": "آیا از حذف \"{productName}\" از سبد مطمئن هستید؟",
+  "@cartRemoveItemConfirm": {
+    "placeholders": {
+      "productName": {}
+    }
+  },
+  "cartCancel": "لغو",
+  "cartEmptyCartTitle": "سبد خالی",
+  "cartEmptyCartConfirm": "آیا از حذف همه اقلام سبد مطمئن هستید؟",
+  "checkout": "تسویه حساب",
+  "checkoutBillingTo": "صورتحساب به",
+  "checkoutDeliveredTo": "تحویل به",
+  "checkoutChange": "تغییر",
+  "checkoutSelectBillingAddress": "انتخاب آدرس صورتحساب",
+  "checkoutSelectShippingAddress": "انتخاب آدرس ارسال",
+  "checkoutBillingAddress": "آدرس صورتحساب",
+  "checkoutEnterAddress": "وارد کردن آدرس",
+  "checkoutFirstName": "نام",
+  "checkoutLastName": "تخلص",
+  "checkoutEmail": "ایمیل",
+  "checkoutPhone": "شماره تماس",
+  "checkoutStreetAddress": "آدرس ساحه",
+  "checkoutCountry": "کشور",
+  "checkoutState": "ولایت",
+  "checkoutCity": "شهر",
+  "checkoutPostcode": "کد پستی",
+  "checkoutCompanyOptional": "شرکت (اختیاری)",
+  "checkoutUseSameAddressShipping": "از همان آدرس برای ارسال استفاده شود؟",
+  "checkoutPhoneValue": "تماس: {phone}",
+  "@checkoutPhoneValue": {
+    "placeholders": {
+      "phone": {}
+    }
+  },
+  "checkoutAddressTypeOffice": "دفتر",
+  "checkoutAddressTypeHome": "خانه",
+  "checkoutAddressTypeBilling": "صورتحساب",
+  "checkoutAddressTypeShipping": "ارسال",
+  "checkoutAddressTypeDefault": "پیش‌فرض",
+  "checkoutFieldRequired": "{field} ضروری است",
+  "@checkoutFieldRequired": {
+    "placeholders": {
+      "field": {}
+    }
+  },
+  "checkoutSaveContinue": "ذخیره و ادامه",
+  "checkoutYourCartEmpty": "سبد شما خالی است",
+  "checkoutSelectCountry": "انتخاب کشور",
+  "checkoutSelectState": "انتخاب ولایت",
+  "checkoutCountryRequired": "انتخاب کشور ضروری است",
+  "checkoutStateRequired": "انتخاب ولایت ضروری است",
+  "checkoutSelectCountryFirst": "نخست کشور را انتخاب کنید",
+  "checkoutShippingMethod": "روش ارسال",
+  "checkoutSaveAddressSeeShipping": "برای دیدن گزینه‌های ارسال، آدرس خود را ذخیره کنید",
+  "checkoutPaymentMethod": "روش پرداخت",
+  "checkoutSelectShippingMethodFirst": "نخست روش ارسال را انتخاب کنید",
+  "checkoutEnterCouponCode": "کد کوپن خود را وارد کنید",
+  "checkoutDiscountCoupon": "تخفیف (کوپن)",
+  "checkoutPlaceOrder": "ثبت سفارش",
+  "thankYouTitle": "سپاس از سفارش شما!",
+  "thankYouSubtitle": "جزئیات سفارش و معلومات پیگیری را برایتان ایمیل می‌کنیم",
+  "thankYouOrderNumber": "شماره سفارش شما #{orderNumber}",
+  "@thankYouOrderNumber": {
+    "placeholders": {
+      "orderNumber": {}
+    }
+  },
+  "thankYouViewOrder": "دیدن سفارش",
+  "thankYouContinueShopping": "ادامه خرید",
+  "accountPleaseTryAgainLater": "لطفاً بعداً دوباره تلاش کنید",
+  "accountUserFallback": "کاربر",
+  "accountBack": "بازگشت",
+  "accountSettings": "تنظیمات",
+  "accountMyOrders": "سفارش‌های من",
+  "accountMyDownloadableProducts": "محصولات قابل بارگیری من",
+  "accountWishlist": "فهرست خواسته‌ها",
+  "accountCompareProducts": "مقایسه محصولات",
+  "accountProductReview": "نظر درباره محصول",
+  "accountAddressBook": "کتابچه آدرس",
+  "accountEditAccount": "ویرایش حساب",
+  "accountLogout": "خروج",
+  "accountLogoutConfirmation": "آیا از خروج مطمئن هستید؟",
+  "accountNoCountriesAvailable": "کشوری موجود نیست. لطفاً دوباره تلاش کنید.",
+  "accountPleaseSelectCountry": "لطفاً کشور را انتخاب کنید",
+  "accountPleaseSelectOrEnterState": "لطفاً ولایت را انتخاب یا وارد کنید",
+  "accountAddressUpdatedSuccessfully": "آدرس با موفقیت به‌روزرسانی شد",
+  "accountAddressAddedSuccessfully": "آدرس با موفقیت اضافه شد",
+  "accountGoBack": "بازگشت",
+  "accountEditAddress": "ویرایش آدرس",
+  "accountAddNewAddress": "افزودن آدرس جدید",
+  "accountFirstNameRequired": "نام ضروری است",
+  "accountLastNameRequired": "تخلص ضروری است",
+  "accountEnterValidEmail": "ایمیل معتبر وارد کنید",
+  "accountCompanyName": "نام شرکت",
+  "accountVatId": "شماره مالیاتی",
+  "accountStreetAddressRequired": "آدرس ساحه ضروری است",
+  "accountCityRequired": "شهر ضروری است",
+  "accountZipPostcode": "کد پستی",
+  "accountZipPostcodeRequired": "کد پستی ضروری است",
+  "accountTelephone": "شماره تماس",
+  "accountPhoneNumberRequired": "شماره تماس ضروری است",
+  "accountChangeDefaultBillingAddress": "تغییر آدرس پیش‌فرض صورتحساب",
+  "accountChangeDefaultShippingAddress": "تغییر آدرس پیش‌فرض ارسال",
+  "accountUpdateAddress": "به‌روزرسانی آدرس",
+  "accountSaveToAddressBook": "ذخیره در کتابچه آدرس",
+  "accountPleaseLoginToWriteReview": "برای نوشتن نظر وارد شوید",
+  "accountPleaseSelectRating": "لطفاً امتیاز را انتخاب کنید",
+  "accountAddReview": "افزودن نظر",
+  "accountReviewSubmitted": "نظر ثبت شد!",
+  "accountNickName": "نام مستعار",
+  "accountEnterYourName": "نام خود را وارد کنید",
+  "accountNameRequired": "نام ضروری است",
+  "accountSummary": "خلاصه",
+  "accountReviewSummaryHint": "خلاصه کوتاه نظر شما",
+  "accountSummaryRequired": "خلاصه ضروری است",
+  "accountReview": "نظر",
+  "accountDetailedReviewHint": "نظر تفصیلی خود را اینجا بنویسید",
+  "accountReviewRequired": "نظر ضروری است",
+  "accountRating": "امتیاز",
+  "accountSubmitReview": "ثبت نظر",
+  "accountCouldNotLoadAddresses": "بارگیری آدرس‌ها ممکن نشد",
+  "accountPleaseTryAgain": "لطفاً دوباره تلاش کنید",
+  "accountNoAddressesSaved": "هیچ آدرسی ذخیره نشده است",
+  "accountAddAddressToGetStarted": "برای شروع یک آدرس جدید اضافه کنید",
+  "accountSelectAddress": "انتخاب آدرس",
+  "accountSetAsDefault": "تنظیم به عنوان پیش‌فرض",
+  "accountAddressTypeHome": "خانه",
+  "accountAddressTypeOffice": "دفتر",
+  "accountAddressTypeCustomer": "مشتری",
+  "accountNoProductsToCompare": "محصولی برای مقایسه نیست",
+  "accountAddProductsToCompareHint": "از صفحه جزئیات محصول، محصولات را برای مقایسه اضافه کنید.",
+  "accountProducts": "محصولات",
+  "accountDescription": "توضیحات",
+  "accountShortDescription": "توضیح کوتاه",
+  "accountActivity": "فعالیت",
+  "accountSeller": "فروشنده",
+  "accountNotAvailable": "موجود نیست",
+  "accountMessageSentSuccessfully": "پیام با موفقیت ارسال شد!",
+  "accountAnErrorOccurred": "خطایی رخ داد",
+  "accountContactUs": "با ما تماس بگیرید",
+  "accountName": "نام",
+  "accountEnterYourEmail": "ایمیل خود را وارد کنید",
+  "accountContact": "تماس",
+  "accountEnterYourPhoneNumber": "شماره تماس خود را وارد کنید",
+  "accountMessage": "پیام",
+  "accountEnterYourMessage": "پیام خود را وارد کنید",
+  "accountSendMessage": "ارسال پیام",
+  "accountNameFieldEmpty": "فیلد نام نمی‌تواند خالی باشد",
+  "accountNameMinChars": "نام باید حداقل ۲ حرف باشد",
+  "accountEmailFieldEmpty": "فیلد ایمیل نمی‌تواند خالی باشد",
+  "accountPleaseEnterValidEmailAddress": "لطفاً آدرس ایمیل معتبر وارد کنید",
+  "accountContactNumberEmpty": "شماره تماس نمی‌تواند خالی باشد",
+  "accountPleaseEnterValidContactNumber": "لطفاً شماره تماس معتبر وارد کنید",
+  "accountMessageFieldEmpty": "فیلد پیام نمی‌تواند خالی باشد",
+  "accountMessageMinChars": "پیام باید حداقل ۱۰ حرف باشد",
+  "accountDownloadableProducts": "محصولات قابل بارگیری",
+  "accountNoDownloadsYet": "هنوز بارگیری انجام نشده است",
+  "accountDownloadsEmptyDescription": "محصولات بارگیری‌شده شما اینجا نمایش داده می‌شوند.",
+  "accountProductsProgress": "{current} / {total} محصول",
+  "@accountProductsProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "accountRemainingDownloadsLeft": "{value} باقی مانده",
+  "@accountRemainingDownloadsLeft": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "accountDownload": "بارگیری",
+  "accountFileName": "فایل: {fileName}",
+  "@accountFileName": {
+    "placeholders": {
+      "fileName": {}
+    }
+  },
+  "accountDownloadWillStartShortly": "بارگیری شما به زودی آغاز می‌شود. پوشه دانلودهای خود را بررسی کنید.",
+  "accountClose": "بستن",
+  "accountOrders": "سفارش‌ها",
+  "accountNoOrdersYet": "هنوز سفارشی ندارید",
+  "accountOrdersEmptyDescription": "سفارش‌های شما پس از خرید اینجا نمایش داده می‌شوند.",
+  "accountOrderSingular": "سفارش",
+  "accountOrderPlural": "سفارش‌ها",
+  "accountOrderTotalItems": "{total} (اقلام {count})",
+  "@accountOrderTotalItems": {
+    "placeholders": {
+      "total": {},
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "accountOrderAndReturn": "سفارش و مرجوعی",
+  "accountTrackOrder": "پیگیری سفارش",
+  "accountReturnPolicy": "سیاست مرجوعی",
+  "accountReturnRequest": "درخواست مرجوعی",
+  "accountNotifications": "اطلاعیه‌ها",
+  "accountPrivacy": "حریم خصوصی",
+  "accountAccount": "حساب",
+  "accountPreferences": "ترجیحات",
+  "accountLanguage": "زبان",
+  "accountNoLanguagesAvailable": "زبانی موجود نیست",
+  "accountCurrency": "واحد پول",
+  "accountOthers": "سایر",
+  "accountNoPagesAvailable": "صفحه‌ای موجود نیست",
+  "accountProductReviews": "نظرات محصول",
+  "accountMyReviews": "نظرات من",
+  "accountNoReviewsYet": "هنوز نظری ثبت نشده است",
+  "accountReviewsEmptyDescription": "نظرات شما درباره محصولات اینجا نمایش داده می‌شود.",
+  "accountReviewSingular": "نظر",
+  "accountReviewPlural": "نظرات",
+  "accountPostedOn": "نشر شده در {date}",
+  "@accountPostedOn": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "accountCloseSettings": "بستن تنظیمات",
+  "accountChangeTheme": "تغییر تم",
+  "accountAllNotifications": "همه اطلاعیه‌ها",
+  "accountOffers": "پیشنهادها",
+  "accountOfflineData": "معلومات آفلاین",
+  "accountTrackRecentlyViewedProducts": "پیگیری و نمایش محصولات اخیراً دیده‌شده",
+  "accountShowSearchTag": "نمایش برچسب جستجو",
+  "accountTryAgain": "تلاش دوباره",
+  "accountYourWishlistEmpty": "فهرست خواسته‌های شما خالی است",
+  "accountWishlistEmptyDescription": "محصولات را ببینید و به فهرست خواسته‌های خود اضافه کنید",
+  "accountItemSingular": "قلم",
+  "accountItemPlural": "اقلام",
+  "accountStartingAt": "شروع از {price}",
+  "@accountStartingAt": {
+    "placeholders": {
+      "price": {}
+    }
+  },
+  "accountAboutThisPage": "درباره این صفحه",
+  "accountPageId": "شناسه صفحه: {id}",
+  "@accountPageId": {
+    "placeholders": {
+      "id": {}
+    }
+  },
+  "mainTabHome": "خانه",
+  "mainTabCategories": "دسته‌ها",
+  "mainTabCart": "سبد",
+  "mainTabAccount": "حساب",
+  "authLoginSuccess": "خوش آمدید! با موفقیت داخل شدید.",
+  "authWelcomeBack": "خوش آمدید!",
+  "authLoginToAccount": "به حساب خود وارد شوید",
+  "authEmailAddress": "آدرس ایمیل",
+  "authEnterYourEmail": "ایمیل خود را وارد کنید",
+  "authPleaseEnterEmail": "لطفاً ایمیل خود را وارد کنید",
+  "authPleaseEnterValidEmail": "لطفاً ایمیل معتبر وارد کنید",
+  "authPassword": "رمز عبور",
+  "authEnterYourPassword": "رمز عبور خود را وارد کنید",
+  "authPleaseEnterPassword": "لطفاً رمز عبور خود را وارد کنید",
+  "authPasswordMinLength": "رمز عبور باید حداقل ۶ حرف باشد",
+  "authForgotPasswordTitle": "رمز را فراموش کرده‌اید؟",
+  "authLogin": "ورود",
+  "authNoAccountPrompt": "حساب ندارید؟ ",
+  "authSignUp": "ثبت نام",
+  "authAccountCreatedSuccess": "حساب شما با موفقیت ایجاد شد!",
+  "authCreateAccount": "ایجاد حساب",
+  "authSignupGetStarted": "برای آغاز ثبت نام کنید",
+  "authFirstNameHint": "نام",
+  "authLastNameHint": "تخلص",
+  "authRequired": "ضروری",
+  "authCreatePasswordHint": "رمز عبور ایجاد کنید",
+  "authConfirmPassword": "تأیید رمز عبور",
+  "authConfirmPasswordHint": "رمز عبور خود را تأیید کنید",
+  "authPleaseConfirmPassword": "لطفاً رمز عبور را تأیید کنید",
+  "authPasswordsDoNotMatch": "رمزهای عبور مطابقت ندارند",
+  "authAlreadyHaveAccountPrompt": "قبلاً حساب دارید؟ ",
+  "authForgotPasswordSubtitle": "ایمیل خود را وارد کنید تا لینک بازنشانی رمز را برایتان بفرستیم.",
+  "authSendResetLink": "ارسال لینک بازنشانی",
+  "authBackToLogin": "بازگشت به ورود",
+  "authNiceToSeeYouHere": "خوشحالیم که اینجا هستید",
+  "accountEditTitle": "ویرایش حساب",
+  "accountFirstNameRequiredLabel": "نام *",
+  "accountLastNameRequiredLabel": "تخلص *",
+  "accountChangeEmail": "تغییر ایمیل",
+  "accountChangePassword": "تغییر رمز عبور",
+  "accountDeleteAccount": "حذف حساب",
+  "accountGender": "جنسیت",
+  "accountSelectGender": "انتخاب جنسیت",
+  "accountDob": "تاریخ تولد",
+  "monthJanShort": "جدی",
+  "monthFebShort": "دلو",
+  "monthMarShort": "حوت",
+  "monthAprShort": "حمل",
+  "monthMayShort": "ثور",
+  "monthJunShort": "جوزا",
+  "monthJulShort": "سرطان",
+  "monthAugShort": "اسد",
+  "monthSepShort": "سنبله",
+  "monthOctShort": "میزان",
+  "monthNovShort": "عقرب",
+  "monthDecShort": "قوس",
+  "accountSubscribeNewsletters": "عضویت در خبرنامه",
+  "accountSaveProfile": "ذخیره پروفایل",
+  "accountNewEmail": "ایمیل جدید",
+  "accountEmailRequired": "ایمیل ضروری است",
+  "accountCurrentPassword": "رمز عبور فعلی",
+  "accountPasswordRequired": "رمز عبور ضروری است",
+  "accountChange": "تغییر",
+  "accountCurrentPasswordRequired": "رمز عبور فعلی ضروری است",
+  "accountNewPassword": "رمز عبور جدید",
+  "accountConfirmPassword": "تأیید رمز عبور",
+  "accountDeleteWarning": "این عمل دائمی است و بازگشت‌پذیر نیست. تمام داده‌های شما حذف خواهد شد.",
+  "accountEnterYourPassword": "رمز عبور خود را وارد کنید",
+  "accountDelete": "حذف",
+  "accountDeleteAddress": "حذف آدرس",
+  "accountDeleteAddressConfirm": "آیا از حذف این آدرس مطمئن هستید؟",
+  "accountGenderMale": "مرد",
+  "accountGenderFemale": "زن",
+  "accountGenderOther": "سایر",
+  "accountOrdersWithNumber": "سفارش {number}",
+  "@accountOrdersWithNumber": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "accountReorderSuccessful": "سفارش مجدد موفق بود",
+  "accountReorderItemsAdded": "{message} \n\n{count} قلم به سبد شما اضافه شد.",
+  "@accountReorderItemsAdded": {
+    "placeholders": {
+      "message": {},
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "accountOk": "خب",
+  "accountGoToCart": "رفتن به سبد",
+  "accountFailedToLoadOrderDetails": "بارگیری جزئیات سفارش ناکام شد",
+  "accountDetails": "جزئیات",
+  "accountInvoices": "فاکتورها",
+  "accountShipments": "مرسولات",
+  "accountPlacedOn": "ثبت شده در {date}",
+  "@accountPlacedOn": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "accountItemsOrdered": "{count} قلم سفارش داده شده",
+  "@accountItemsOrdered": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "accountBillingAddress": "آدرس صورتحساب",
+  "accountShippingAddress": "آدرس ارسال",
+  "accountShippingMethod": "روش ارسال",
+  "accountPaymentMethod": "روش پرداخت",
+  "accountNoInvoicesForOrder": "برای این سفارش فاکتوری نیست",
+  "accountInvoicedCount": "{count} فاکتور شده",
+  "@accountInvoicedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "accountNoShipmentsForOrder": "برای این سفارش مرسوله‌ای نیست",
+  "accountReorder": "سفارش مجدد",
+  "accountMoreInfo": "معلومات بیشتر",
+  "accountOrderedQty": "تعداد سفارش",
+  "accountShipped": "ارسال شده",
+  "accountInvoiced": "فاکتور شده",
+  "accountUnitPrice": "قیمت واحد",
+  "accountSubTotalWithSpace": "مجموع جزئی",
+  "accountTotalPaid": "کل پرداخت شده",
+  "accountTotalRefunded": "کل مسترد شده",
+  "accountTotalDue": "باقی‌مانده پرداخت",
+  "accountInvoiceNumber": "فاکتور {number}",
+  "@accountInvoiceNumber": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "accountShipmentNumber": "مرسوله {number}",
+  "@accountShipmentNumber": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "accountFailedToLoadInvoiceDetails": "بارگیری جزئیات فاکتور ناکام شد",
+  "accountInvoiceStatus": "وضعیت فاکتور",
+  "accountInvoiceDate": "تاریخ فاکتور",
+  "accountOrderId": "شناسه سفارش",
+  "accountOrderDate": "تاریخ سفارش",
+  "accountOrderStatus": "وضعیت سفارش",
+  "accountChannel": "کانال",
+  "accountDefault": "پیش‌فرض",
+  "accountStatusPaid": "پرداخت شده",
+  "accountStatusPending": "در انتظار",
+  "accountStatusPendingPayment": "در انتظار پرداخت",
+  "accountStatusOverdue": "معوق",
+  "accountStatusRefunded": "مسترد شده",
+  "accountShippedQty": "تعداد ارسال شده",
+  "accountInvoicedQty": "تعداد فاکتور شده",
+  "accountUnitPriceWithColon": "قیمت واحد:",
+  "accountSubTotalWithColon": "مجموع جزئی:",
+  "accountDownloadInvoice": "بارگیری فاکتور",
+  "accountInvoice": "فاکتور",
+  "accountRecentOrders": "سفارش‌های اخیر",
+  "accountNoRecentOrders": "سفارش جدیدی ندارید",
+  "accountStatusProcessing": "در حال پردازش",
+  "accountStatusCompleted": "تکمیل شده",
+  "accountStatusCancelled": "لغو شده",
+  "accountStatusClosed": "بسته شده",
+  "accountStatusUnknown": "نامعلوم",
+  "accountWishlistItemsCount": "اقلام فهرست خواسته‌ها ({count})",
+  "@accountWishlistItemsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "accountNoWishlistItems": "فهرست خواسته‌ها خالی است",
+  "accountDefaultAddresses": "آدرس‌های پیش‌فرض",
+  "accountNoProductReviewsYet": "هنوز نظری درباره محصولات ثبت نشده است",
+  "searchFailedTitle": "جستجو ناکام شد",
+  "searchHint": "جستجوی محصولات",
+  "searchImageSearch": "جستجو با تصویر",
+  "searchRecentSearches": "جستجوهای اخیر",
+  "searchClearAll": "پاک کردن همه",
+  "searchTopCategories": "دسته‌های برتر",
+  "searchResultsFound": "{count} نتیجه یافت شد",
+  "@searchResultsFound": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchDiscountOff": "{percent}% تخفیف",
+  "@searchDiscountOff": {
+    "placeholders": {
+      "percent": {}
+    }
+  },
+  "searchNoProductsFound": "محصولی یافت نشد",
+  "searchTryDifferentTerm": "با عبارت دیگری جستجو کنید",
+  "searchSpeechNotAvailable": "تشخیص گفتار در دسترس نیست",
+  "searchFailedToStartVoice": "آغاز ورودی صوتی ناکام شد: {error}",
+  "@searchFailedToStartVoice": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "searchMicrophonePermissionDenied": "اجازه میکروفون رد شد",
+  "searchRetake": "تصویربرداری دوباره",
+  "searchSearch": "جستجو",
+  "searchTryAgain": "تلاش دوباره",
+  "searchRecognizedObjects": "اشیای شناسایی شده",
+  "searchResult": "نتیجه:",
+  "searchFailedToCaptureImage": "گرفتن تصویر ناکام شد",
+  "searchProcessing": "در حال پردازش... {progress}%",
+  "@searchProcessing": {
+    "placeholders": {
+      "progress": {
+        "type": "int"
+      }
+    }
+  },
+  "searchOpeningCamera": "در حال باز کردن دوربین...",
+  "searchFailedToProcessImage": "پردازش تصویر ناکام شد",
+  "homeRecentlyViewedProducts": "محصولات اخیراً دیده‌شده",
+  "accountItemsCount": "{count} قلم",
+  "@accountItemsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "accountTrack": "پیگیری",
+  "accountTrackingVia": "پیگیری {trackNumber} از طریق {carrier}",
+  "@accountTrackingVia": {
+    "placeholders": {
+      "trackNumber": {},
+      "carrier": {}
+    }
+  },
+  "accountUnknownCarrier": "شرکت حمل نامعلوم",
+  "accountTrackingNumber": "شماره پیگیری",
+  "accountSkuValue": "کد محصول : {sku}",
+  "@accountSkuValue": {
+    "placeholders": {
+      "sku": {}
+    }
+  },
+  "accountShippedQtyValue": "تعداد ارسال شده : {qty}",
+  "@accountShippedQtyValue": {
+    "placeholders": {
+      "qty": {
+        "type": "int"
+      }
+    }
+  }
+}

@@ -9,9 +9,11 @@ import 'app_localizations_ar.dart';
 import 'app_localizations_de.dart';
 import 'app_localizations_en.dart';
 import 'app_localizations_es.dart';
+import 'app_localizations_fa.dart';
 import 'app_localizations_fr.dart';
 import 'app_localizations_it.dart';
 import 'app_localizations_nl.dart';
+import 'app_localizations_ps.dart';
 import 'app_localizations_ru.dart';
 import 'app_localizations_tr.dart';
 import 'app_localizations_uk.dart';
@@ -106,9 +108,13 @@ abstract class AppLocalizations {
     Locale('de'),
     Locale('en'),
     Locale('es'),
+    Locale('fa'),
+    Locale('fa', 'AF'),
     Locale('fr'),
     Locale('it'),
     Locale('nl'),
+    Locale('ps'),
+    Locale('ps', 'AF'),
     Locale('ru'),
     Locale('tr'),
     Locale('uk'),
@@ -3250,9 +3256,11 @@ class _AppLocalizationsDelegate
     'de',
     'en',
     'es',
+    'fa',
     'fr',
     'it',
     'nl',
+    'ps',
     'ru',
     'tr',
     'uk',
@@ -3263,6 +3271,26 @@ class _AppLocalizationsDelegate
 }
 
 AppLocalizations lookupAppLocalizations(Locale locale) {
+  // Lookup logic when language+country codes are specified.
+  switch (locale.languageCode) {
+    case 'fa':
+      {
+        switch (locale.countryCode) {
+          case 'AF':
+            return AppLocalizationsFaAf();
+        }
+        break;
+      }
+    case 'ps':
+      {
+        switch (locale.countryCode) {
+          case 'AF':
+            return AppLocalizationsPsAf();
+        }
+        break;
+      }
+  }
+
   // Lookup logic when only language code is specified.
   switch (locale.languageCode) {
     case 'ar':
@@ -3273,12 +3301,16 @@ AppLocalizations lookupAppLocalizations(Locale locale) {
       return AppLocalizationsEn();
     case 'es':
       return AppLocalizationsEs();
+    case 'fa':
+      return AppLocalizationsFa();
     case 'fr':
       return AppLocalizationsFr();
     case 'it':
       return AppLocalizationsIt();
     case 'nl':
       return AppLocalizationsNl();
+    case 'ps':
+      return AppLocalizationsPs();
     case 'ru':
       return AppLocalizationsRu();
     case 'tr':

@@ -1,0 +1,763 @@
+{
+"@@locale": "ps",
+  "appTitle": "آسان",
+  "homeFailedToLoad": "د اصلي پاڼې بارول ناکام شول",
+  "commonUnknownError": "نامعلومه ستونزه",
+  "commonRetry": "بیا هڅه",
+  "commonTimeoutError": "سرور ډیر وخت نیسي. مهرباني وکړئ خپله انټرنیټ اړیکه وګورئ او بیا هڅه وکړئ.",
+  "commonUnableToReachServer": "سرور ته لاسرسی نشو. مهرباني وکړئ خپله انټرنیټ اړیکه وګورئ او بیا هڅه وکړئ.",
+  "commonNetworkError": "شبکه کې ستونزه رامنځته شوه. مهرباني وکړئ خپله انټرنیټ اړیکه وګورئ او بیا هڅه وکړئ.",
+  "commonProcessingError": "د معلوماتو په پروسس کې ستونزه راغله. مهرباني وکړئ وروسته بیا هڅه وکړئ.",
+  "commonMissingInformation": "اړین معلومات نیمگړي دي. مهرباني وکړئ ټول اړین فیلډونه ډک کړئ او بیا هڅه وکړئ.",
+  "commonTooManyRequests": "ډیرې غوښتنې شوې. مهرباني وکړئ یو څه انتظار وکړئ.",
+  "commonServerError": "سرور کې ستونزه وه. مهرباني وکړئ وروسته بیا هڅه وکړئ.",
+  "commonPermissionDenied": "تاسو د دې کار اجازه نه لرئ.",
+  "commonSecureConnectionError": "خوندي اړیکه رامینځته نشوه. مهرباني وکړئ وروسته بیا هڅه وکړئ.",
+  "commonCartSessionExpired": "ستاسو د ټوکرۍ ناسته پای ته رسیدلې. مهرباني وکړئ بیا هڅه وکړئ.",
+  "commonGenericError": "یوه ستونزه رامینځته شوه. مهرباني وکړئ بیا هڅه وکړئ.",
+  "commonGenericErrorWithContext": "د {context} پرمهال ستونزه راغله. مهرباني وکړئ بیا هڅه وکړئ.",
+  "@commonGenericErrorWithContext": {
+    "placeholders": {
+      "context": {}
+    }
+  },
+  "commonEdit": "سمول",
+  "authInvalidCredentials": "ستاسو ليکل برېښنالیک یا پاسورډ سم نه دی. مهرباني وکړئ بیا هڅه وکړئ.",
+  "authSessionExpired": "ستاسو ناسته پای ته رسیدلې. مهرباني وکړئ بیا ننوځئ.",
+  "authSessionInvalid": "ستاسو ناسته نوره سمه نه ده. مهرباني وکړئ بیا ننوځئ.",
+  "homeFeaturedProducts": "ځانګړي توکي",
+  "homeDefaultProducts": "توکي",
+  "homeBackToTop": "بیرته پورته",
+  "homeViewCart": "د ټوکرۍ کتل",
+  "homeAddedToCartMessage": "{productName} ټوکري ته ورزی شو",
+  "@homeAddedToCartMessage": {
+    "placeholders": {
+      "productName": {}
+    }
+  },
+  "homeLoginToManageWishlist": "د غوښتنلیز لیست مدیریت لپاره ننوځئ",
+  "homeAddedToWishlist": "غوښتنلیز لیست ته ورزی شو",
+  "homeRemovedFromWishlist": "له غوښتنلیز لیست څخه لیرې شو",
+  "homeViewAll": "ټول وګورئ",
+  "homeCollections": "ټولګې",
+  "homeCategorySemanticLabel": "{categoryName} کټګوري",
+  "@homeCategorySemanticLabel": {
+    "placeholders": {
+      "categoryName": {}
+    }
+  },
+  "homeDiscountOff": "{percent}% تخفیف",
+  "@homeDiscountOff": {
+    "placeholders": {
+      "percent": {}
+    }
+  },
+  "productFailedToLoad": "توکي بار نشول",
+  "productNotFound": "توکي ونه موندل شول",
+  "productDetail": "د توکو جزئیات",
+  "productDetails": "جزئیات",
+  "productShowLess": "لږ وښایاست",
+  "productLoadMore": "نور بار کړئ",
+  "productMoreInformations": "نور معلومات",
+  "productSku": "کوډ",
+  "productType": "ډول",
+  "productBrand": "برانډ",
+  "productColor": "رنګ",
+  "productSize": "مقدار",
+  "productReviews": "نظرونه",
+  "productNoReviewsYet": "تر اوسه نظره نه ده ثبت شوې",
+  "productRating": "{count} درجه",
+  "@productRating": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "productReviewsCount": "{count} نظر",
+  "@productReviewsCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "productPostedOn": "خپره شوې پر {year} {month} {day}",
+  "@productPostedOn": {
+    "placeholders": {
+      "day": {},
+      "month": {},
+      "year": {}
+    }
+  },
+  "productReviewSubmitted": "ستاسو نظر ثبت شو!",
+  "productWriteReview": "نظر لیکل",
+  "productPleaseLoginForReviews": "د خپلو نظرونو کتلو لپاره ننوځئ",
+  "productLoadMoreReviews": "نور نظرونه راوړل",
+  "productRelatedProduct": "اړوند توکي",
+  "productDiscountOff": "{percent}% تخفیف",
+  "@productDiscountOff": {
+    "placeholders": {
+      "percent": {}
+    }
+  },
+  "productVeryGood": "ډیر ښه",
+  "productGood": "ښه",
+  "productAverage": "منځنی",
+  "productBad": "خراب",
+  "productVeryBad": "ډیر خراب",
+  "productInStock": "موجود دی",
+  "productOutOfStock": "نه موجود",
+  "productQuantity": "اندازه",
+  "productWishlistAction": "غوښتنې",
+  "productCompareAction": " پرتله",
+  "productShareAction": "شریکول",
+  "productLoginToCompare": "د پرتلې لپاره ننوځئ",
+  "productAddedToCompare": "پرتله کې ورزی شو",
+  "productAddToCart": "ټوکري ته زیاتول",
+  "accountMoveToCart": "ټوکري ته لیږدول",
+  "productBuyNow": "سمدلاسه اخیستل",
+  "productSelectOptionsFirst": "مهرباني وکړئ لومړی د توکو انتخابونه وټاکئ",
+  "productBookingBookTable": "میز نیول *",
+  "productBookingSelectDateRequired": "نیټه ټاکل *",
+  "productBookingSelectSlotRequired": "وخت ټاکل *",
+  "productBookingSpecialRequestNotesRequired": "ځانګړی غوښتنه/یادونه *",
+  "productBookingBookAppointment": "ملاقات نیول *",
+  "productBookingDateFormatHint": "کال-میاشت-ورځ",
+  "productBookingFrom": "له",
+  "productBookingTo": "تر",
+  "productBookingSelectDate": "نیټه ټاکل",
+  "productBookingLocation": "موقعیت",
+  "productBookingSlotDuration": "د وخت موده",
+  "productBookingAvailability": "موجودیت",
+  "productBookingStartDate": "د پیل نېټه",
+  "productBookingEndDate": "د پای نېټه",
+  "productBookingDate": "نېټه",
+  "productBookingViewOnMap": "په نقشه کې کتل",
+  "productBookingEventOn": "پیښه پر :",
+  "productBookingBookYourTicket": "تیکت اخیستل",
+  "productBookingSlotDurationLabel": "د وخت موده :",
+  "productBookingDurationMinutes": "{count} دقیقې",
+  "@productBookingDurationMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "productBookingAvailableFrom": "موجود له",
+  "productBookingAvailableTo": "موجود تر",
+  "productBookingSpecialRequestNotesHint": "ځانګړی غوښتنه/یادونه",
+  "productBookingChooseRentOption": "د کرایې انتخاب ټاکل *",
+  "productBookingDailyBasis": "ورځنی بنسټ",
+  "productBookingHourlyBasis": "ساعتي بنسټ",
+  "productBookingNoDatesAvailable": "د نیولو لپاره نېټه نشته",
+  "productBookingSelectSlot": "وخت ټاکل",
+  "productBookingSelectDateFirst": "لومړی نېټه وټاکئ",
+  "productBookingChooseDateFirstToSeeSlots": "د موجودو وختونو کتلو لپاره لومړی نېټه وټاکئ.",
+  "productBookingLoadingSlots": "وختونه راځي...",
+  "productBookingSlotsLoadingForSelectedDate": "د ټاکل شوې نېټې لپاره موجود وختونه راځي.",
+  "productBookingUnableToLoadSlots": "وختونه را نه وړل شول",
+  "productBookingNoSlotsAvailable": "کوم وخت نشته",
+  "productBookingNoSlotsAvailableForSelectedDate": "د ټاکل شوې نېټې لپاره کوم وخت نشته.",
+  "productBookingSelectOneSlotToContinue": "د دوام لپاره یو موجود وخت وټاکئ.",
+  "productBookingSpecialRequestNotesLowercase": "ځانګړې غوښتنې یادونې",
+  "productDownloadableLinks": "لیکنې",
+  "productDownloadableSamples": "نمونې",
+  "productDownloadSample": "نمونه ښکته کول",
+  "productDefaultName": "توکي",
+  "categoryDefaultName": "کټګورۍ",
+  "categorySubCategories": "فرعي کټګورۍ",
+  "categorySomethingWentWrong": "یوه ستونزه رامینځته شوه",
+  "categoryUnknownError": "نامعلومه ستونزه",
+  "categoryItemsFound": "{count} توکي وموندل شول",
+  "@categoryItemsFound": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+  "categoryNoProductsFound": "توکي ونه موندل شول",
+  "categorySort": "برابرونه",
+  "categorySortByTitle": "برابرول د",
+  "categorySortAZ": "الف تر ی",
+  "categorySortZA": "ی تر الف",
+  "categorySortNewest": "نوي لومړي",
+  "categorySortOldest": "زاړه لومړي",
+  "categorySortCheapest": "ارزان لومړي",
+  "categorySortExpensive": "گران لومړي",
+  "categoryFilter": "فلټر",
+  "categoryFilters": "فلټرونه",
+  "categoryNoFiltersAvailable": "کوم فلټر نشته",
+  "categoryFiltersWillAppear": "فلټرونه هغه وخت ښکاري چې دې کټګورۍ لپاره وي",
+  "categoryApplyFilters": "فلټرونه تطبیقول",
+  "categoryApplyFiltersCount": "فلټرونه تطبیقول ({count})",
+  "@categoryApplyFiltersCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "categoryClearAll": "ټول پاکول",
+  "categoryTryAdjustingFilters": "خپل فلټرونه یا د لټون معیار بدل کړئ",
+  "categoryError": "ستیونزه",
+  "categoryLoginToManageWishlist": "د غوښتنلیز لیست مدیریت لپاره ننوځئ",
+  "categoryAddedToWishlist": "غوښتنلیز لیست ته ورزی شو",
+  "categoryRemovedFromWishlist": "له غوښتنلیز لیست څخه لیرې شو",
+  "categoryFailedToUpdateWishlist": "غوښتنلیز لیست تازه نشو: {error}",
+  "@categoryFailedToUpdateWishlist": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "wishlistItemRemoved": "توکی له غوښتنلیز لیست څخه لیرې شو",
+  "cart": "ټوکری",
+  "cartPleaseLoginWishlist": "د غوښتنلیز لیست کتلو لپاره ننوځئ",
+  "cartItemsInCart": "په ټوکري کې {count} {itemText}",
+  "@cartItemsInCart": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "itemText": {}
+    }
+  },
+  "cartYourCartEmpty": "ستاسو ټوکری خالي ده",
+  "cartAddProductsHere": "د توکو کتلو لپاره یې ټوکري ته ورزی کړئ",
+  "cartContinueShopping": "خرید ته دوام",
+  "cartUnit": "عدد",
+  "cartUnits": "عدد",
+  "cartPleaseLoginWishlistAdd": "غوښتنلیز لیست ته د زیاتولو لپاره ننوځئ",
+  "cartMovedToWishlist": "غوښتنلیز لیست ته ولیږدول شو",
+  "cartFailedMoveWishlist": "غوښتنلیز لیست ته لیږدول ناکام شو: {error}",
+  "@cartFailedMoveWishlist": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "cartAddedToCartSuccess": "توکي په بریالیتوب سره ټوکري ته ورزی شول",
+  "productSelectDownloadLink": "مهرباني وکړئ لږ تر لږه یوه لیکه وټاکئ",
+  "cartViewMore": "نور وګورئ",
+  "cartViewLess": "لږ وګورئ",
+  "cartEmptyCartAction": "ټوکري خالي کول",
+  "cartApplyCoupon": "کوپن تطبیقول",
+  "cartCouponCode": "د کوپن کوډ",
+  "cartApply": "تطبیقول",
+  "cartAppliedCoupon": "تطبیق شوی کوپن",
+  "cartRemove": "لیرې کول",
+  "cartPriceBreak": "د بیې تفصیل",
+  "cartSubTotal": "فرعي مجموعه",
+  "cartDiscount": "تخفیف",
+  "cartDeliveryCharges": "د لیږد فیس",
+  "cartTax": "بانډه",
+  "cartGrandTotal": "ټوله مجموعه",
+  "cartAmountToBePaid": "د ورکولو اندازه",
+  "cartPayNow": "اوس پیسې ورکړئ",
+  "cartRemoveItem": "توکی لیرې کول",
+  "cartRemoveItemConfirm": "ایا ډاډه یاست چې \"{productName}\" له ټوکري لیرې کړئ؟",
+  "@cartRemoveItemConfirm": {
+    "placeholders": {
+      "productName": {}
+    }
+  },
+  "cartCancel": "لغوه کول",
+  "cartEmptyCartTitle": "خالي ټوکری",
+  "cartEmptyCartConfirm": "ایا ډاډه یاست چې ټول توکي له ټوکري لیرې کړئ؟",
+  "checkout": "محاسبې",
+  "checkoutBillingTo": "حساب ورکول",
+  "checkoutDeliveredTo": "رسول",
+  "checkoutChange": "بدلون",
+  "checkoutSelectBillingAddress": "د حساب پتې ټاکل",
+  "checkoutSelectShippingAddress": "د لیږد پتې ټاکل",
+  "checkoutBillingAddress": "د حساب پته",
+  "checkoutEnterAddress": "پته لیکل",
+  "checkoutFirstName": "نوم",
+  "checkoutLastName": "تخلص",
+  "checkoutEmail": "برېښنالیک",
+  "checkoutPhone": "ټیلیفون",
+  "checkoutStreetAddress": "د سیمې پته",
+  "checkoutCountry": "هېواد",
+  "checkoutState": "ولایت",
+  "checkoutCity": "ښار",
+  "checkoutPostcode": "پوستي کوډ",
+  "checkoutCompanyOptional": "شرکت (اختیاري)",
+  "checkoutUseSameAddressShipping": "همدغه پته د لیږد لپاره کارول کیږي؟",
+  "checkoutPhoneValue": "اړیکه: {phone}",
+  "@checkoutPhoneValue": {
+    "placeholders": {
+      "phone": {}
+    }
+  },
+  "checkoutAddressTypeOffice": "دفتر",
+  "checkoutAddressTypeHome": "کور",
+  "checkoutAddressTypeBilling": "حساب",
+  "checkoutAddressTypeShipping": "لیږد",
+  "checkoutAddressTypeDefault": "اصلي",
+  "checkoutFieldRequired": "{field} اړین دی",
+  "@checkoutFieldRequired": {
+    "placeholders": {
+      "field": {}
+    }
+  },
+  "checkoutSaveContinue": "ثبت او دوام",
+  "checkoutYourCartEmpty": "ستاسو ټوکری خالي ده",
+  "checkoutSelectCountry": "هېواد ټاکل",
+  "checkoutSelectState": "ولایت ټاکل",
+  "checkoutCountryRequired": "هېواد اړین دی",
+  "checkoutStateRequired": "ولایت اړین دی",
+  "checkoutSelectCountryFirst": "لومړی هېواد وټاکئ",
+  "checkoutShippingMethod": "د لیږد طریقه",
+  "checkoutSaveAddressSeeShipping": "د لیږد انتخابونو کتلو لپاره خپله پته ثبت کړئ",
+  "checkoutPaymentMethod": "د تادیې طریقه",
+  "checkoutSelectShippingMethodFirst": "لومړی د لیږد طریقه وټاکئ",
+  "checkoutEnterCouponCode": "خپل کوپن کوډ ولیکئ",
+  "checkoutDiscountCoupon": "تخفیف (کوپن)",
+  "checkoutPlaceOrder": "فرمایش ثبتول",
+  "thankYouTitle": "ستاسو فرمایش مننه!",
+  "thankYouSubtitle": "موږ به ستاسو د فرمایش جزئیات او د تعقیب معلومات برېښنالیک کړو",
+  "thankYouOrderNumber": "ستاسو د فرمایش شمېره #{orderNumber}",
+  "@thankYouOrderNumber": {
+    "placeholders": {
+      "orderNumber": {}
+    }
+  },
+  "thankYouViewOrder": "فرمایش کتل",
+  "thankYouContinueShopping": "خرید ته دوام",
+  "accountPleaseTryAgainLater": "مهرباني وکړئ وروسته بیا هڅه وکړئ",
+  "accountUserFallback": "کاروونکی",
+  "accountBack": "بیرته",
+  "accountSettings": "امستنې",
+  "accountMyOrders": "زما فرمایشونه",
+  "accountMyDownloadableProducts": "زما راکښلو وړ توکي",
+  "accountWishlist": "غوښتنلیز لیست",
+  "accountCompareProducts": "توکي پرتله کول",
+  "accountProductReview": "د توکو نظر",
+  "accountAddressBook": "پتې کتابچه",
+  "accountEditAccount": "حساب سمول",
+  "accountLogout": "وتل",
+  "accountLogoutConfirmation": "ایا ډاډه یاست چې وتل غواړئ؟",
+  "accountNoCountriesAvailable": "هېواد نشته. مهرباني وکړئ بیا هڅه وکړئ.",
+  "accountPleaseSelectCountry": "مهرباني وکړئ هېواد وټاکئ",
+  "accountPleaseSelectOrEnterState": "مهرباني وکړئ ولایت وټاکئ یا ولیکئ",
+  "accountAddressUpdatedSuccessfully": "پته په بریالیتوب سره تازه شوه",
+  "accountAddressAddedSuccessfully": "پته په بریالیتوب سره ورزی شوه",
+  "accountGoBack": "بیرته تلل",
+  "accountEditAddress": "پته سمول",
+  "accountAddNewAddress": "نوې پته ورزیول",
+  "accountFirstNameRequired": "نوم اړین دی",
+  "accountLastNameRequired": "تخلص اړین دی",
+  "accountEnterValidEmail": "سم برېښنالیک ولیکئ",
+  "accountCompanyName": "د شرکت نوم",
+  "accountVatId": "مالیاتي شمېره",
+  "accountStreetAddressRequired": "د سیمې پته اړینه ده",
+  "accountCityRequired": "ښار اړین دی",
+  "accountZipPostcode": "پوستي کوډ",
+  "accountZipPostcodeRequired": "پوستي کوډ اړین دی",
+  "accountTelephone": "ټیلیفون",
+  "accountPhoneNumberRequired": "ټیلیفون شمېره اړینه ده",
+  "accountChangeDefaultBillingAddress": "د حساب اصلي پته بدلول",
+  "accountChangeDefaultShippingAddress": "د لیږد اصلي پته بدلول",
+  "accountUpdateAddress": "پته تازه کول",
+  "accountSaveToAddressBook": "پتې کتابچې ته ثبتول",
+  "accountPleaseLoginToWriteReview": "د نظر لیکلو لپاره ننوځئ",
+  "accountPleaseSelectRating": "مهرباني وکړئ درجه وټاکئ",
+  "accountAddReview": "نظر ورزیول",
+  "accountReviewSubmitted": "نظر ثبت شو!",
+  "accountNickName": "ټوپکی نوم",
+  "accountEnterYourName": "خپل نوم ولیکئ",
+  "accountNameRequired": "نوم اړین دی",
+  "accountSummary": "لنډیز",
+  "accountReviewSummaryHint": "د خپل نظر لنډ بیان",
+  "accountSummaryRequired": "لنډیز اړین دی",
+  "accountReview": "نظر",
+  "accountDetailedReviewHint": "خپل مفصل نظر دلته ولیکئ",
+  "accountReviewRequired": "نظر اړین دی",
+  "accountRating": "درجه",
+  "accountSubmitReview": "نظر سپارل",
+  "accountCouldNotLoadAddresses": "پتې را نه وړل شوې",
+  "accountPleaseTryAgain": "مهرباني وکړئ بیا هڅه وکړئ",
+  "accountNoAddressesSaved": "هېڅ پته ثابتة نشته",
+  "accountAddAddressToGetStarted": "د پیل لپاره نوې پته ورزی کړئ",
+  "accountSelectAddress": "پته ټاکل",
+  "accountSetAsDefault": "اصلي ټاکل",
+  "accountAddressTypeHome": "کور",
+  "accountAddressTypeOffice": "دفتر",
+  "accountAddressTypeCustomer": "پیرودونکی",
+  "accountNoProductsToCompare": "د پرتلې لپاره توکي نشته",
+  "accountAddProductsToCompareHint": "د توکو د تفصیل پاڼې څخه پرتله لپاره توکي ورزی کړئ.",
+  "accountProducts": "توکي",
+  "accountDescription": "تشریح",
+  "accountShortDescription": "لنډه تشریح",
+  "accountActivity": "کړنه",
+  "accountSeller": "پلورونکی",
+  "accountNotAvailable": "نشته",
+  "accountMessageSentSuccessfully": "پیغام په بریالیتوب ولېږل شو!",
+  "accountAnErrorOccurred": "یوه ستونزه رامینځته شوه",
+  "accountContactUs": "زموږ سره اړیکه",
+  "accountName": "نوم",
+  "accountEnterYourEmail": "خپل برېښنالیک ولیکئ",
+  "accountContact": "اړیکه",
+  "accountEnterYourPhoneNumber": "خپله ټیلیفون شمېره ولیکئ",
+  "accountMessage": "پیغام",
+  "accountEnterYourMessage": "خپل پیغام ولیکئ",
+  "accountSendMessage": "پیغام لېږل",
+  "accountNameFieldEmpty": "د نوم فیلډ نه شي خالي",
+  "accountNameMinChars": "نوم باید لږ تر لږه ۲ توري وي",
+  "accountEmailFieldEmpty": "د برېښنالیک فیلډ نه شي خالي",
+  "accountPleaseEnterValidEmailAddress": "مهرباني وکړئ سم برېښنالیک ولیکئ",
+  "accountContactNumberEmpty": "د اړیکې شمېره نه شي خالي",
+  "accountPleaseEnterValidContactNumber": "مهرباني وکړئ سمه اړیکه شمېره ولیکئ",
+  "accountMessageFieldEmpty": "د پیغام فیلډ نه شي خالي",
+  "accountMessageMinChars": "پیغام باید لږ تر لږه ۱۰ توري وي",
+  "accountDownloadableProducts": "راکښلو وړ توکي",
+  "accountNoDownloadsYet": "تر اوسه راکښنه نشته",
+  "accountDownloadsEmptyDescription": "ستاسو راکښلي توکي دلته ښکاري.",
+  "accountProductsProgress": "{current} / {total} توکي",
+  "@accountProductsProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "accountRemainingDownloadsLeft": "{value} پاتې",
+  "@accountRemainingDownloadsLeft": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+  "accountDownload": "ښکته کول",
+  "accountFileName": "فایل: {fileName}",
+  "@accountFileName": {
+    "placeholders": {
+      "fileName": {}
+    }
+  },
+  "accountDownloadWillStartShortly": "ستاسو راکښنه ژبه پیلیږي. خپله دانلودونه فولډر وګورئ.",
+  "accountClose": "بندول",
+  "accountOrders": "فرمایشونه",
+  "accountNoOrdersYet": "تر اوسه فرمایش نشته",
+  "accountOrdersEmptyDescription": "ستاسو فرمایشونه د اخیستو وروسته دلته ښکاري.",
+  "accountOrderSingular": "فرمایش",
+  "accountOrderPlural": "فرمایشونه",
+  "accountOrderTotalItems": "{total} (توکي {count})",
+  "@accountOrderTotalItems": {
+    "placeholders": {
+      "total": {},
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "accountOrderAndReturn": "فرمایش او بیرته راګرځیدنه",
+  "accountTrackOrder": "فرمایش تعقیبول",
+  "accountReturnPolicy": "د بیرته راګرځیدنې پالیسي",
+  "accountReturnRequest": "د بیرته راګرځیدنې غوښتنه",
+  "accountNotifications": "خبرتیاوې",
+  "accountPrivacy": "محرمیت",
+  "accountAccount": "حساب",
+  "accountPreferences": "غوراوي",
+  "accountLanguage": "ژبه",
+  "accountNoLanguagesAvailable": "هېڅ ژبه نشته",
+  "accountCurrency": "پیسو واحد",
+  "accountOthers": "نور",
+  "accountNoPagesAvailable": "هېڅ پاڼه نشته",
+  "accountProductReviews": "د توکو نظرونه",
+  "accountMyReviews": "زما نظرونه",
+  "accountNoReviewsYet": "تر اوسه نظر نشته",
+  "accountReviewsEmptyDescription": "ستاسو د توکو نظرونه دلته ښکاري.",
+  "accountReviewSingular": "نظر",
+  "accountReviewPlural": "نظرونه",
+  "accountPostedOn": "خپره شوې پر {date}",
+  "@accountPostedOn": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "accountCloseSettings": "امستنې بندول",
+  "accountChangeTheme": "تم بدلول",
+  "accountAllNotifications": "ټولې خبرتیاوې",
+  "accountOffers": "وړاندیزونه",
+  "accountOfflineData": "آفلاین معلومات",
+  "accountTrackRecentlyViewedProducts": "نوي لیدل شوي توکي تعقیبول او ښودل",
+  "accountShowSearchTag": "د لټون نښه ښودل",
+  "accountTryAgain": "بیا هڅه",
+  "accountYourWishlistEmpty": "ستاسو غوښتنلیز لیست خالی دی",
+  "accountWishlistEmptyDescription": "توکي وګورئ او خپل غوښتنلیز لیست ته یې ورزی کړئ",
+  "accountItemSingular": "توکی",
+  "accountItemPlural": "توکي",
+  "accountStartingAt": "پیل له {price}",
+  "@accountStartingAt": {
+    "placeholders": {
+      "price": {}
+    }
+  },
+  "accountAboutThisPage": "د دې پاڼې په اړه",
+  "accountPageId": "د پاڼې شمېره: {id}",
+  "@accountPageId": {
+    "placeholders": {
+      "id": {}
+    }
+  },
+  "mainTabHome": "کور",
+  "mainTabCategories": "کټګورۍ",
+  "mainTabCart": "ټوکری",
+  "mainTabAccount": "حساب",
+  "authLoginSuccess": "ښه راغلاست! په بریالیتوب ننوتلې.",
+  "authWelcomeBack": "بیا ښه راغلاست!",
+  "authLoginToAccount": "خپل حساب ته ننوځئ",
+  "authEmailAddress": "برېښنالیک پته",
+  "authEnterYourEmail": "خپل برېښنالیک ولیکئ",
+  "authPleaseEnterEmail": "مهرباني وکړئ خپل برېښنالیک ولیکئ",
+  "authPleaseEnterValidEmail": "مهرباني وکړئ سم برېښنالیک ولیکئ",
+  "authPassword": "پاسورډ",
+  "authEnterYourPassword": "خپل پاسورډ ولیکئ",
+  "authPleaseEnterPassword": "مهرباني وکړئ خپل پاسورډ ولیکئ",
+  "authPasswordMinLength": "پاسورډ باید لږ تر لږه ۶ توري وي",
+  "authForgotPasswordTitle": "پاسورډ مو هېر دی؟",
+  "authLogin": "ننوتل",
+  "authNoAccountPrompt": "حساب نه لرئ؟ ",
+  "authSignUp": "نوم لیکنه",
+  "authAccountCreatedSuccess": "حساب په بریالیتوب جوړ شو!",
+  "authCreateAccount": "حساب جوړول",
+  "authSignupGetStarted": "د پیل لپاره نوم ولیکئ",
+  "authFirstNameHint": "نوم",
+  "authLastNameHint": "تخلص",
+  "authRequired": "اړین",
+  "authCreatePasswordHint": "پاسورډ جوړ کړئ",
+  "authConfirmPassword": "پاسورډ تاییدول",
+  "authConfirmPasswordHint": "خپل پاسورډ تایید کړئ",
+  "authPleaseConfirmPassword": "مهرباني وکړئ پاسورډ تایید کړئ",
+  "authPasswordsDoNotMatch": "پاسورډونه سره سم نه دي",
+  "authAlreadyHaveAccountPrompt": "دمخه حساب لرئ؟ ",
+  "authForgotPasswordSubtitle": "خپل برېښنالیک ولیکئ، موږ به د پاسورډ بیا ټاکلو لیکن درولېږو.",
+  "authSendResetLink": "د بیا ټاکلو لیکن لېږل",
+  "authBackToLogin": "ننوتلو ته بیرته",
+  "authNiceToSeeYouHere": "خوښ یو چې دلته یاست",
+  "accountEditTitle": "حساب سمول",
+  "accountFirstNameRequiredLabel": "نوم *",
+  "accountLastNameRequiredLabel": "تخلص *",
+  "accountChangeEmail": "برېښنالیک بدلول",
+  "accountChangePassword": "پاسورډ بدلول",
+  "accountDeleteAccount": "حساب ړنګول",
+  "accountGender": "جنسیت",
+  "accountSelectGender": "جنسیت ټاکل",
+  "accountDob": "د زوکړې نېټه",
+  "monthJanShort": "جدی",
+  "monthFebShort": "دلو",
+  "monthMarShort": "حوت",
+  "monthAprShort": "وری",
+  "monthMayShort": "غویی",
+  "monthJunShort": "غبرګولی",
+  "monthJulShort": "چنګاښ",
+  "monthAugShort": "زمری",
+  "monthSepShort": "وږی",
+  "monthOctShort": "لړم",
+  "monthNovShort": "لیندۍ",
+  "monthDecShort": "مرغومی",
+  "accountSubscribeNewsletters": "خبرپاڼو ته ګډون",
+  "accountSaveProfile": "پروفایل ثبتول",
+  "accountNewEmail": "نوی برېښنالیک",
+  "accountEmailRequired": "برېښنالیک اړین دی",
+  "accountCurrentPassword": "اوسنی پاسورډ",
+  "accountPasswordRequired": "پاسورډ اړین دی",
+  "accountChange": "بدلون",
+  "accountCurrentPasswordRequired": "اوسنی پاسورډ اړین دی",
+  "accountNewPassword": "نوی پاسورډ",
+  "accountConfirmPassword": "پاسورډ تاییدول",
+  "accountDeleteWarning": "دا کړنه دایمي ده او بیرته نه شي کیدای. ستاسو ټول معلومات ړنګ شی.",
+  "accountEnterYourPassword": "خپل پاسورډ ولیکئ",
+  "accountDelete": "ړنګول",
+  "accountDeleteAddress": "پته ړنګول",
+  "accountDeleteAddressConfirm": "ایا ډاډه یاست چې دا پته ړنګه کړئ؟",
+  "accountGenderMale": "نارینه",
+  "accountGenderFemale": "ښځینه",
+  "accountGenderOther": "نور",
+  "accountOrdersWithNumber": "فرمایش {number}",
+  "@accountOrdersWithNumber": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "accountReorderSuccessful": "بیا فرمایش بریالی شو",
+  "accountReorderItemsAdded": "{message} \n\n{count} توکي ستاسو ټوکري ته ورزی شول.",
+  "@accountReorderItemsAdded": {
+    "placeholders": {
+      "message": {},
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "accountOk": "سمه ده",
+  "accountGoToCart": "ټوکري ته تلل",
+  "accountFailedToLoadOrderDetails": "د فرمایش جزئیات را نه وړل شول",
+  "accountDetails": "جزئیات",
+  "accountInvoices": "بلونه",
+  "accountShipments": "مرسل شوي",
+  "accountPlacedOn": "ثبت شوی پر {date}",
+  "@accountPlacedOn": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+  "accountItemsOrdered": "{count} توکي فرمایش شوي",
+  "@accountItemsOrdered": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "accountBillingAddress": "د حساب پته",
+  "accountShippingAddress": "د لیږد پته",
+  "accountShippingMethod": "د لیږد طریقه",
+  "accountPaymentMethod": "د تادیې طریقه",
+  "accountNoInvoicesForOrder": "د دې فرمایش لپاره بل نشته",
+  "accountInvoicedCount": "{count} بایل شوي",
+  "@accountInvoicedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "accountNoShipmentsForOrder": "د دې فرمایش لپاره مرسل شوی نشته",
+  "accountReorder": "بیا فرمایش",
+  "accountMoreInfo": "نور معلومات",
+  "accountOrderedQty": "فرمایش شوې اندازه",
+  "accountShipped": "ولېږل شو",
+  "accountInvoiced": "بایل شو",
+  "accountUnitPrice": "د واحد بیې",
+  "accountSubTotalWithSpace": "فرعي مجموعه",
+  "accountTotalPaid": "ټوله ورکړل شوې",
+  "accountTotalRefunded": "ټوله بیرته ورکړل شوې",
+  "accountTotalDue": "پاتې تادیه",
+  "accountInvoiceNumber": "بل {number}",
+  "@accountInvoiceNumber": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "accountShipmentNumber": "مرسله {number}",
+  "@accountShipmentNumber": {
+    "placeholders": {
+      "number": {}
+    }
+  },
+  "accountFailedToLoadInvoiceDetails": "د بل جزئیات را نه وړل شول",
+  "accountInvoiceStatus": "د بل حالت",
+  "accountInvoiceDate": "د بل نېټه",
+  "accountOrderId": "د فرمایش شمېره",
+  "accountOrderDate": "د فرمایش نېټه",
+  "accountOrderStatus": "د فرمایش حالت",
+  "accountChannel": "چینل",
+  "accountDefault": "اصلي",
+  "accountStatusPaid": "ورکړل شوی",
+  "accountStatusPending": "په تمه",
+  "accountStatusPendingPayment": "د تادیې په تمه",
+  "accountStatusOverdue": "ناوقت",
+  "accountStatusRefunded": "بیرته ورکړل شوی",
+  "accountShippedQty": "ولېږل شوې اندازه",
+  "accountInvoicedQty": "بایل شوې اندازه",
+  "accountUnitPriceWithColon": "د واحد بیې:",
+  "accountSubTotalWithColon": "فرعي مجموعه:",
+  "accountDownloadInvoice": "بل ښکته کول",
+  "accountInvoice": "بل",
+  "accountRecentOrders": "نوي فرمایشونه",
+  "accountNoRecentOrders": "نوي فرمایش نشته",
+  "accountStatusProcessing": "په پروسس کې",
+  "accountStatusCompleted": "بشپړ شوی",
+  "accountStatusCancelled": "لغوه شوی",
+  "accountStatusClosed": "بند شوی",
+  "accountStatusUnknown": "نامعلوم",
+  "accountWishlistItemsCount": "د غوښتنلیز لیست توکي ({count})",
+  "@accountWishlistItemsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "accountNoWishlistItems": "د غوښتنلیز لیست توکي نشته",
+  "accountDefaultAddresses": "اصلي پتې",
+  "accountNoProductReviewsYet": "تر اوسه د توکو نظر نشته",
+  "searchFailedTitle": "لټون ناکام شو",
+  "searchHint": "توکي لټول",
+  "searchImageSearch": "انځوري لټون",
+  "searchRecentSearches": "نوي لټونونه",
+  "searchClearAll": "ټول پاکول",
+  "searchTopCategories": "لوړې کټګورۍ",
+  "searchResultsFound": "{count} نتیجې وموندل شوې",
+  "@searchResultsFound": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchDiscountOff": "{percent}% تخفیف",
+  "@searchDiscountOff": {
+    "placeholders": {
+      "percent": {}
+    }
+  },
+  "searchNoProductsFound": "توکي ونه موندل شول",
+  "searchTryDifferentTerm": "بل عبارت ولټوئ",
+  "searchSpeechNotAvailable": "د وینا پیژندنه نشته",
+  "searchFailedToStartVoice": "د غږ داخلول پیل نشول: {error}",
+  "@searchFailedToStartVoice": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "searchMicrophonePermissionDenied": "د مایکروفون اجازه رد شوه",
+  "searchRetake": "بیا انځوراخیستل",
+  "searchSearch": "لټون",
+  "searchTryAgain": "بیا هڅه",
+  "searchRecognizedObjects": "پیژندل شوي شیان",
+  "searchResult": "نتیجه:",
+  "searchFailedToCaptureImage": "انځوراخیستل ناکام شول",
+  "searchProcessing": "پروسس کیږي... {progress}%",
+  "@searchProcessing": {
+    "placeholders": {
+      "progress": {
+        "type": "int"
+      }
+    }
+  },
+  "searchOpeningCamera": "کمره پرانیستل کیږي...",
+  "searchFailedToProcessImage": "انځور پروسس نشو",
+  "homeRecentlyViewedProducts": "نوي لیدل شوي توکي",
+  "accountItemsCount": "{count} توکي",
+  "@accountItemsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "accountTrack": "تعقیب",
+  "accountTrackingVia": "{trackNumber} تعقیب د {carrier} له لارې",
+  "@accountTrackingVia": {
+    "placeholders": {
+      "trackNumber": {},
+      "carrier": {}
+    }
+  },
+  "accountUnknownCarrier": "نامعلوم شرکت",
+  "accountTrackingNumber": "د تعقیب شمېره",
+  "accountSkuValue": "کوډ : {sku}",
+  "@accountSkuValue": {
+    "placeholders": {
+      "sku": {}
+    }
+  },
+  "accountShippedQtyValue": "ولېږل شوې اندازه : {qty}",
+  "@accountShippedQtyValue": {
+    "placeholders": {
+      "qty": {
+        "type": "int"
+      }
+    }
+  }
+}

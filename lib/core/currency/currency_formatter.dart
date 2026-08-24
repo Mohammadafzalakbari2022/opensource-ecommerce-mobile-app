@@ -17,6 +17,7 @@ class CurrencyFormatter {
     'SAR': '﷼',
     'CAD': r'C$',
     'AUD': r'A$',
+    'AFN': '؋',
   };
 
   static String? _currentCode;
